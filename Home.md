@@ -1,4 +1,13 @@
-Welcome to the freesample wiki!
+# Design goals
+
+* 90 Gsps equivalent sample rate
+* Fairly high vertical resolution (12+ bits)
+* Equivalent time SAR ADC for low cost traded against WFM/s
+* 50 ohm single ended input. Can connect external differential amplifier or 
+
+# Trigger subsystem
+
+# Misc notes
 
 HMC674 on incoming differential data for trigger
 
