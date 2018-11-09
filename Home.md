@@ -6,7 +6,7 @@
 * 50 ohm single ended input. Can connect external differential amplifier or Z0 probe
 * Focus is on plotting eyes of incoming high speed serial streams. SGMII/1000base-X is a minimum requirement, higher rate is desirable. NB6L295MMNG can do up to 2.5 Gbps.
 
-Next generation ideas:
+## ideas for next version
 * HMC856 can do 28 Gbps with 3ps tap size (333 Gsps o_O), however it's almost $300 and has a max delay of 100 ps. We'd have to cascade it with something else to get coarse resolution.
 * HMC910 can do 32 Gbps with continuously variable analog delay but maxes out at 70 ps. Almost $400.
 
