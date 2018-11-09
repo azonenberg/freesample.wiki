@@ -4,7 +4,7 @@
 * Fairly high vertical resolution (12+ bits)
 * Equivalent time SAR ADC for low cost traded against WFM/s
 * 50 ohm single ended input. Can connect external differential amplifier or Z0 probe
-* Focus is on plotting eyes of incoming high speed serial streams. SGMII/1000base-X is a minimum requirement, higher rate is desirable.
+* Focus is on plotting eyes of incoming high speed serial streams. SGMII/1000base-X is a minimum requirement, higher rate is desirable. NB6L295MMNG can do up to 2.5 Gbps.
 
 # Trigger subsystem
 
