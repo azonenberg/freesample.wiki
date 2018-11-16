@@ -22,6 +22,8 @@ Need to delay a minimum of one UI on a PRBS so we see both rising and falling ed
 Sample at ~11 ps steps along the waveform
 Obviously need to calibrate somehow, probably measure a predictable ramp or something?
 
+NB7L14M fanout buffer
+
 Take (delayed) output of trigger circuit and drive a second HMC674
 
 Use our standard DAC flow to generate analog reference voltages
